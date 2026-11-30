@@ -1,0 +1,11 @@
+I oppose the motion. We do **not** need strong laws to regulate AI—we need **smart, flexible oversight** that does not choke innovation before its benefits are fully realized.
+
+First, “strong laws” sound reassuring, but in practice they are often **slow, rigid, and outdated the moment they are passed**. AI is evolving too quickly for heavy-handed legislation to keep up. If governments lock in strict rules now, they risk regulating yesterday’s technology while tomorrow’s systems slip through untouched. What AI needs is adaptive governance, not blunt legal overreach.
+
+Second, overly strong regulation will **entrench the biggest companies** and hurt competition. Large tech firms can afford armies of lawyers and compliance teams; startups cannot. The result is that the very laws meant to control AI may end up protecting incumbents and crushing smaller innovators. That means less competition, fewer alternatives, and slower progress. A market dominated by a few giants is not safer—it is simply less accountable and less dynamic.
+
+Third, many of the harms blamed on AI are not unique to AI at all—they are **human harms using a new tool**: bias, misinformation, privacy abuse, and cybercrime already exist. The real solution is enforcing existing laws against fraud, discrimination, and data abuse, while applying targeted rules where truly necessary. We do not need sweeping new legal walls around all AI; we need focused enforcement and practical standards.
+
+Finally, strong regulation risks **stifling enormous public benefit**. AI can improve healthcare, accelerate scientific discovery, support education, and boost productivity across the economy. If we burden development with excessive legal barriers, we delay those benefits for everyone, not just companies. The cost of overregulation is not abstract—it is lost cures, lost efficiency, and lost opportunity.
+
+So the case against the motion is simple: strong AI laws may feel decisive, but they are likely to be **too slow, too broad, and too damaging**. The better path is targeted oversight, existing legal enforcement, and innovation-friendly standards that manage risk without smothering progress. We should shape AI wisely—not strangle it.
