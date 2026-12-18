@@ -22,3 +22,4 @@ build-backend = "hatchling.build"
 
 [tool.crewai]
 type = "crew"
+project_id = "56fae68f-901c-46d1-a8a5-56fb8e8bf380"
