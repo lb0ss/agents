@@ -85,8 +85,9 @@ class StockPicker():
         return Crew(
             agents=self.agents,
             tasks=self.tasks, 
-            process=Process.hierarchical,
+            process=Process.hierarchical,   # expects a manager and use the manager for delegation
             verbose=True,
+            memory=True,
             tracing=True,
             manager_agent=manager
         )
