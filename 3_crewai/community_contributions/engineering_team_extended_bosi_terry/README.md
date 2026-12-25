@@ -1,7 +1,8 @@
 # Dev Team Agents
 
 A CrewAI team of six agents that turns your requirements into a working app, in any stack.
-The project lives at https://github.com/lb0ss/dev_team_agents.
+The project lives at https://github.com/lb0ss/dev_team_agents, with the full README, tests and the
+[design](https://github.com/lb0ss/dev_team_agents/blob/main/docs/design.md).
 It extends the Week 3 engineering team from Ed Donner's agents course in three ways:
 
 1. **Any stack.** Agents get Claude Code style tools (read, write and edit files, and run any shell command) in a
